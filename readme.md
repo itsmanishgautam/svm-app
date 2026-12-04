@@ -16,9 +16,9 @@ This was a collaborative project. I primarily worked on the backend — creating
 Follow these steps to set up and run the project locally:
 
 ```bash
-# Clone the repository (replace with your repo link if hosted)
-git clone https://github.com/your-username/svmquiz.git
-cd svmquiz
+# Clone the repository
+git clone https://github.com/itsmanishgautam/svm-app.git
+cd svm-app
 
 # Create a virtual environment
 python -m venv myenv
